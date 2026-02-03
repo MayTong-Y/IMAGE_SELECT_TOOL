@@ -1,0 +1,7 @@
+streamlit
+numpy
+Pillow
+scipy
+pandas
+opencv-python
+scikit-image

@@ -1,0 +1,397 @@
+{
+  "good_examples": [
+    {
+      "file_path": "C:/Users/郢/Desktop/Selected/matlab_slice_35.mat",
+      "file_name": "matlab_slice_35.mat",
+      "features": {
+        "contrast": 31.687183347915635,
+        "sharpness": 12.825053733176901,
+        "brightness": 73.16463851928711,
+        "edge_density": 0.003887176513671875,
+        "edge_strength": 0.9912300109863281,
+        "edge_clarity": 18.919954279955498,
+        "avg_circularity": 0.17363600703170415,
+        "avg_area": 28802.277777777777,
+        "cell_count": 9,
+        "texture_uniformity": 0.797040007426419
+      },
+      "added_time": "2026-02-02 20:02:12.543541"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Selected/matlab_slice_36.mat",
+      "file_name": "matlab_slice_36.mat",
+      "features": {
+        "contrast": 31.44309286398778,
+        "sharpness": 12.318378002833924,
+        "brightness": 73.660400390625,
+        "edge_density": 0.003902435302734375,
+        "edge_strength": 0.9951210021972656,
+        "edge_clarity": 18.607161221567907,
+        "avg_circularity": 0.23501957870061788,
+        "avg_area": 86478.83333333333,
+        "cell_count": 3,
+        "texture_uniformity": 0.7952390913851716
+      },
+      "added_time": "2026-02-02 20:02:12.604908"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Selected/matlab_slice_37.mat",
+      "file_name": "matlab_slice_37.mat",
+      "features": {
+        "contrast": 31.46352263705163,
+        "sharpness": 12.067066151750623,
+        "brightness": 73.65474700927734,
+        "edge_density": 0.0036773681640625,
+        "edge_strength": 0.9377288818359375,
+        "edge_clarity": 18.551009751966582,
+        "avg_circularity": 0.11993068223842474,
+        "avg_area": 32413.4375,
+        "cell_count": 8,
+        "texture_uniformity": 0.7960904075007575
+      },
+      "added_time": "2026-02-02 20:02:12.662308"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Selected/matlab_slice_38.mat",
+      "file_name": "matlab_slice_38.mat",
+      "features": {
+        "contrast": 31.149689317663682,
+        "sharpness": 12.090766839450225,
+        "brightness": 74.16264343261719,
+        "edge_density": 0.003154754638671875,
+        "edge_strength": 0.8044624328613281,
+        "edge_clarity": 18.33535547926153,
+        "avg_circularity": 0.32731187528560207,
+        "avg_area": 32386.4375,
+        "cell_count": 8,
+        "texture_uniformity": 0.793772599980018
+      },
+      "added_time": "2026-02-02 20:02:12.719829"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Selected/matlab_slice_39.mat",
+      "file_name": "matlab_slice_39.mat",
+      "features": {
+        "contrast": 31.0858613403265,
+        "sharpness": 11.018073804618325,
+        "brightness": 73.01716613769531,
+        "edge_density": 0.00412750244140625,
+        "edge_strength": 1.0525131225585938,
+        "edge_clarity": 18.202774318606284,
+        "avg_circularity": 0.17306743598939028,
+        "avg_area": 32396.25,
+        "cell_count": 8,
+        "texture_uniformity": 0.7954473955324076
+      },
+      "added_time": "2026-02-02 20:02:12.772510"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Selected/matlab_slice_40.mat",
+      "file_name": "matlab_slice_40.mat",
+      "features": {
+        "contrast": 30.923759278648625,
+        "sharpness": 10.335044231265783,
+        "brightness": 73.80804443359375,
+        "edge_density": 0.0030364990234375,
+        "edge_strength": 0.7743072509765625,
+        "edge_clarity": 18.048623961509357,
+        "avg_circularity": 0.32697649579486643,
+        "avg_area": 25911.1,
+        "cell_count": 10,
+        "texture_uniformity": 0.7968716512259717
+      },
+      "added_time": "2026-02-02 20:02:12.827658"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Selected/matlab_slice_41.mat",
+      "file_name": "matlab_slice_41.mat",
+      "features": {
+        "contrast": 30.961657797630163,
+        "sharpness": 10.111433556070551,
+        "brightness": 74.08267211914062,
+        "edge_density": 0.00278472900390625,
+        "edge_strength": 0.7101058959960938,
+        "edge_clarity": 17.980720657900576,
+        "avg_circularity": 0.1718097471558108,
+        "avg_area": 51834.8,
+        "cell_count": 5,
+        "texture_uniformity": 0.7958300736500107
+      },
+      "added_time": "2026-02-02 20:02:12.902382"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Selected/matlab_slice_42.mat",
+      "file_name": "matlab_slice_42.mat",
+      "features": {
+        "contrast": 30.70116345141669,
+        "sharpness": 10.04071756429039,
+        "brightness": 74.84432983398438,
+        "edge_density": 0.0019989013671875,
+        "edge_strength": 0.5097198486328125,
+        "edge_clarity": 17.82640355975075,
+        "avg_circularity": 0.31237388874535843,
+        "avg_area": 51906.0,
+        "cell_count": 5,
+        "texture_uniformity": 0.7940268888778677
+      },
+      "added_time": "2026-02-02 20:02:12.953713"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Selected/matlab_slice_43.mat",
+      "file_name": "matlab_slice_43.mat",
+      "features": {
+        "contrast": 30.945025557570037,
+        "sharpness": 10.07954405900091,
+        "brightness": 74.67653274536133,
+        "edge_density": 0.0024871826171875,
+        "edge_strength": 0.6342315673828125,
+        "edge_clarity": 17.954628339216157,
+        "avg_circularity": 0.3564152350970893,
+        "avg_area": 51829.4,
+        "cell_count": 5,
+        "texture_uniformity": 0.7946940488764241
+      },
+      "added_time": "2026-02-02 20:02:13.000338"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Selected/matlab_slice_44.mat",
+      "file_name": "matlab_slice_44.mat",
+      "features": {
+        "contrast": 31.052578157805925,
+        "sharpness": 10.31005859002471,
+        "brightness": 74.16720962524414,
+        "edge_density": 0.002841949462890625,
+        "edge_strength": 0.7246971130371094,
+        "edge_clarity": 18.019246038345273,
+        "avg_circularity": 0.44702759171983075,
+        "avg_area": 86437.83333333333,
+        "cell_count": 3,
+        "texture_uniformity": 0.7932042269967654
+      },
+      "added_time": "2026-02-02 20:02:13.065646"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Selected/matlab_slice_45.mat",
+      "file_name": "matlab_slice_45.mat",
+      "features": {
+        "contrast": 31.23154217170144,
+        "sharpness": 10.342250708708889,
+        "brightness": 73.99831008911133,
+        "edge_density": 0.0032806396484375,
+        "edge_strength": 0.8365631103515625,
+        "edge_clarity": 18.12561475274996,
+        "avg_circularity": 0.1271180993357187,
+        "avg_area": 32430.6875,
+        "cell_count": 8,
+        "texture_uniformity": 0.7933800345927169
+      },
+      "added_time": "2026-02-02 20:02:13.122589"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Selected/matlab_slice_46.mat",
+      "file_name": "matlab_slice_46.mat",
+      "features": {
+        "contrast": 31.21531312945497,
+        "sharpness": 10.25683194991143,
+        "brightness": 74.63596725463867,
+        "edge_density": 0.00324249267578125,
+        "edge_strength": 0.8268356323242188,
+        "edge_clarity": 18.139712816577937,
+        "avg_circularity": 0.46692542087983624,
+        "avg_area": 51902.9,
+        "cell_count": 5,
+        "texture_uniformity": 0.7943404064863145
+      },
+      "added_time": "2026-02-02 20:02:13.174026"
+    }
+  ],
+  "bad_examples": [
+    {
+      "file_path": "C:/Users/郢/Desktop/Discarded/matlab_slice_0.mat",
+      "file_name": "matlab_slice_0.mat",
+      "features": {
+        "contrast": 28.000277582362685,
+        "sharpness": 111.7402284888085,
+        "brightness": 117.41276168823242,
+        "edge_density": 0.0670928955078125,
+        "edge_strength": 17.108688354492188,
+        "edge_clarity": 51.284035777589445,
+        "avg_circularity": 0.18485345236434172,
+        "avg_area": 6681.855263157895,
+        "cell_count": 38,
+        "texture_uniformity": 0.8019139105454238
+      },
+      "added_time": "2026-02-02 20:02:13.224219"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Discarded/matlab_slice_1.mat",
+      "file_name": "matlab_slice_1.mat",
+      "features": {
+        "contrast": 28.65592201361105,
+        "sharpness": 111.3568626702181,
+        "brightness": 117.6241683959961,
+        "edge_density": 0.06449127197265625,
+        "edge_strength": 16.445274353027344,
+        "edge_clarity": 51.00901481217559,
+        "avg_circularity": 0.1937859610658254,
+        "avg_area": 5166.244897959184,
+        "cell_count": 49,
+        "texture_uniformity": 0.8015107352112106
+      },
+      "added_time": "2026-02-02 20:02:13.274594"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Discarded/matlab_slice_2.mat",
+      "file_name": "matlab_slice_2.mat",
+      "features": {
+        "contrast": 27.889251571665447,
+        "sharpness": 95.52633633371443,
+        "brightness": 118.36795425415039,
+        "edge_density": 0.05182647705078125,
+        "edge_strength": 13.215751647949219,
+        "edge_clarity": 47.88165041626931,
+        "avg_circularity": 0.21299090008576507,
+        "avg_area": 6509.2307692307695,
+        "cell_count": 39,
+        "texture_uniformity": 0.8013624619343469
+      },
+      "added_time": "2026-02-02 20:02:13.329077"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Discarded/matlab_slice_4.mat",
+      "file_name": "matlab_slice_4.mat",
+      "features": {
+        "contrast": 28.888732436475415,
+        "sharpness": 89.42437726532808,
+        "brightness": 113.81843566894531,
+        "edge_density": 0.045379638671875,
+        "edge_strength": 11.571807861328125,
+        "edge_clarity": 45.493198793547734,
+        "avg_circularity": 0.32309476197021014,
+        "avg_area": 8200.887096774193,
+        "cell_count": 31,
+        "texture_uniformity": 0.8041975429514573
+      },
+      "added_time": "2026-02-02 20:02:13.383900"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Discarded/matlab_slice_5.mat",
+      "file_name": "matlab_slice_5.mat",
+      "features": {
+        "contrast": 30.21898934125286,
+        "sharpness": 88.94560499941872,
+        "brightness": 113.94352722167969,
+        "edge_density": 0.044620513916015625,
+        "edge_strength": 11.378231048583984,
+        "edge_clarity": 45.25354624029837,
+        "avg_circularity": 0.2730934796218125,
+        "avg_area": 11588.59090909091,
+        "cell_count": 22,
+        "texture_uniformity": 0.8037776728742906
+      },
+      "added_time": "2026-02-02 20:02:13.442434"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Discarded/matlab_slice_6.mat",
+      "file_name": "matlab_slice_6.mat",
+      "features": {
+        "contrast": 30.543747307266408,
+        "sharpness": 80.7278173869563,
+        "brightness": 109.5834732055664,
+        "edge_density": 0.048587799072265625,
+        "edge_strength": 12.389888763427734,
+        "edge_clarity": 43.501885840855635,
+        "avg_circularity": 0.29982666729088653,
+        "avg_area": 11094.630434782608,
+        "cell_count": 23,
+        "texture_uniformity": 0.8014247523097007
+      },
+      "added_time": "2026-02-02 20:02:13.515725"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Discarded/matlab_slice_92.mat",
+      "file_name": "matlab_slice_92.mat",
+      "features": {
+        "contrast": 28.35010108785676,
+        "sharpness": 306.2485512710264,
+        "brightness": 133.32440948486328,
+        "edge_density": 0.09135055541992188,
+        "edge_strength": 23.294391632080078,
+        "edge_clarity": 62.62316380947569,
+        "avg_circularity": 0.25863534706460584,
+        "avg_area": 6664.868421052632,
+        "cell_count": 38,
+        "texture_uniformity": 0.7941978900344269
+      },
+      "added_time": "2026-02-02 20:02:13.597466"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Discarded/matlab_slice_91.mat",
+      "file_name": "matlab_slice_91.mat",
+      "features": {
+        "contrast": 27.046836358591737,
+        "sharpness": 240.7070574927493,
+        "brightness": 117.6930923461914,
+        "edge_density": 0.0971527099609375,
+        "edge_strength": 24.773941040039062,
+        "edge_clarity": 56.32668005735613,
+        "avg_circularity": 0.29367348131622356,
+        "avg_area": 7911.25,
+        "cell_count": 32,
+        "texture_uniformity": 0.7999803135753762
+      },
+      "added_time": "2026-02-02 20:02:13.644997"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Discarded/matlab_slice_90.mat",
+      "file_name": "matlab_slice_90.mat",
+      "features": {
+        "contrast": 26.797985012224586,
+        "sharpness": 179.51717703613394,
+        "brightness": 102.99248504638672,
+        "edge_density": 0.10454559326171875,
+        "edge_strength": 26.65912628173828,
+        "edge_clarity": 50.662851471812345,
+        "avg_circularity": 0.319446304941174,
+        "avg_area": 9436.537037037036,
+        "cell_count": 27,
+        "texture_uniformity": 0.7976368611271182
+      },
+      "added_time": "2026-02-02 20:02:13.709077"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Discarded/matlab_slice_89.mat",
+      "file_name": "matlab_slice_89.mat",
+      "features": {
+        "contrast": 26.730082838291494,
+        "sharpness": 150.12756464950508,
+        "brightness": 90.05850601196289,
+        "edge_density": 0.11898422241210938,
+        "edge_strength": 30.34097671508789,
+        "edge_clarity": 45.50797410687676,
+        "avg_circularity": 0.34355351773481424,
+        "avg_area": 9474.351851851852,
+        "cell_count": 27,
+        "texture_uniformity": 0.8032299244951141
+      },
+      "added_time": "2026-02-02 20:02:13.773014"
+    },
+    {
+      "file_path": "C:/Users/郢/Desktop/Discarded/matlab_slice_88.mat",
+      "file_name": "matlab_slice_88.mat",
+      "features": {
+        "contrast": 27.52748929544481,
+        "sharpness": 116.45754491466505,
+        "brightness": 81.38866424560547,
+        "edge_density": 0.12515640258789062,
+        "edge_strength": 31.91488265991211,
+        "edge_clarity": 42.26018956839336,
+        "avg_circularity": 0.34593638600892146,
+        "avg_area": 14281.25,
+        "cell_count": 18,
+        "texture_uniformity": 0.7998377675248929
+      },
+      "added_time": "2026-02-02 20:02:13.821414"
+    }
+  ]
+}
