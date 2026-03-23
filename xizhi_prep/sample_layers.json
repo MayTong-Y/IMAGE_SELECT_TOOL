@@ -1,0 +1,26 @@
+{
+  "layers": [
+    {
+      "name": "photonic_fc1",
+      "op": "omac_matmul",
+      "m": 1,
+      "k": 784,
+      "n": 256,
+      "note": "MNIST 28x28 flatten to hidden layer"
+    },
+    {
+      "name": "photonic_fc2",
+      "op": "omac_matmul",
+      "m": 1,
+      "k": 256,
+      "n": 64
+    },
+    {
+      "name": "classifier",
+      "op": "linear",
+      "in_features": 64,
+      "out_features": 10,
+      "batch": 1
+    }
+  ]
+}
